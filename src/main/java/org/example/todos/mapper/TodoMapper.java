@@ -11,6 +11,7 @@ import org.springframework.stereotype.Component;
 public class TodoMapper {
 
     public TodoResponse toResponse(Todo todo) {
+        System.out.println("MapStruct");
         return new TodoResponse(
                 todo.getId(),
                 todo.getTitle(),
@@ -20,6 +21,7 @@ public class TodoMapper {
     }
 
     public Todo toEntity(TodoRequest request) {
+        System.out.println("MapStruct");
         return new Todo(
                 null,
                 request.getTitle().trim(),
@@ -29,6 +31,7 @@ public class TodoMapper {
     }
 
     public Todo toEntity(TodoUpdateRequest request) {
+        System.out.println("MapStruct");
         return new Todo(
                 request.getId(),
                 request.getTitle().trim(),
