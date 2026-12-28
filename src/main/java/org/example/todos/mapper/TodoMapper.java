@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 public class TodoMapper {
 
     public TodoResponse toResponse(Todo todo) {
-        System.out.println("MapStruct");
+        System.out.println("MapStruct v2");
         return new TodoResponse(
                 todo.getId(),
                 todo.getTitle(),
